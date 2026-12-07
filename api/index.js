@@ -26,14 +26,14 @@ app.use(
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.send("SuperGuard brighton Backend Server Running");
+  res.send("SuperGuard pest control Backend Server Running");
 });
 
 /* ==========================================================
    BRAND CONFIG
 ========================================================== */
 
-const BRAND_NAME = "SuperGuard brighton Pest Control ";
+const BRAND_NAME = "SuperGuard  Pest Control uk";
 
 const BRAND_PRIMARY = "#5E50B5";
 const BRAND_PRIMARY_DARK = "#4C4098";
@@ -628,8 +628,8 @@ Automated callback notification from
 
 const PORT = process.env.PORT || 5000;
 
-// app.listen(PORT, () => {
-//   console.log(`${BRAND_NAME} server running on port ${PORT}`);
-// });
+app.listen(PORT, () => {
+  console.log(`${BRAND_NAME} server running on port ${PORT}`);
+});
 
 export default app;
